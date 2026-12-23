@@ -18,8 +18,8 @@ import config
 
 COLUNAS = ["produto", "estabelecimento", "preco", "data"]
 
-# Preços inventados para o vídeo. O nome da loja aparece em toda resposta do bot,
-# então quem assiste sempre vê que o dado é fictício.
+# Preços fictícios para testar o bot. O nome da loja aparece em toda resposta,
+# então quem usa sempre vê que o dado é fictício.
 FICTICIO = "(fictício)"
 DEMONSTRACAO = {
     "Arroz branco 5kg": ("27.90", "25.50", None),
@@ -138,7 +138,7 @@ def main(argumentos=None):
     comandos.add_parser("importar-precos", help="grava os preços de um arquivo CSV").add_argument(
         "arquivo"
     )
-    comandos.add_parser("carregar-demonstracao", help="grava preços fictícios para o vídeo")
+    comandos.add_parser("carregar-demonstracao", help="grava preços fictícios para testar o bot")
     comandos.add_parser("remover-demonstracao", help="tira os preços fictícios")
     comandos.add_parser("acessos", help="mostra quem acessou, com data e hora")
     comandos.add_parser("apagar-registros", help="apaga nomes e acessos de todos")
